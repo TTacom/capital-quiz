@@ -1,0 +1,23 @@
+
+[
+  {"country": "대한민국", "capital": "서울", "continent": "아시아"},
+  {"country": "일본", "capital": "도쿄", "continent": "아시아"},
+  {"country": "중국", "capital": "베이징", "continent": "아시아"},
+  {"country": "태국", "capital": "방콕", "continent": "아시아"},
+  {"country": "베트남", "capital": "하노이", "continent": "아시아"},
+  {"country": "영국", "capital": "런던", "continent": "유럽"},
+  {"country": "프랑스", "capital": "파리", "continent": "유럽"},
+  {"country": "독일", "capital": "베를린", "continent": "유럽"},
+  {"country": "이탈리아", "capital": "로마", "continent": "유럽"},
+  {"country": "스페인", "capital": "마드리드", "continent": "유럽"},
+  {"country": "미국", "capital": "워싱턴 D.C.", "continent": "아메리카"},
+  {"country": "캐나다", "capital": "오타와", "continent": "아메리카"},
+  {"country": "멕시코", "capital": "멕시코시티", "continent": "아메리카"},
+  {"country": "브라질", "capital": "브라질리아", "continent": "아메리카"},
+  {"country": "아르헨티나", "capital": "부에노스아이레스", "continent": "아메리카"},
+  {"country": "이집트", "capital": "카이로", "continent": "아프리카"},
+  {"country": "나이지리아", "capital": "아부자", "continent": "아프리카"},
+  {"country": "남아프리카 공화국", "capital": "프리토리아", "continent": "아프리카"},
+  {"country": "호주", "capital": "캔버라", "continent": "오세아니아"},
+  {"country": "뉴질랜드", "capital": "웰링턴", "continent": "오세아니아"}
+]

@@ -1,0 +1,131 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+
+body {
+    font-family: 'Nanum Pen Script', cursive;
+    background-color: #f0f8ff; /* AliceBlue */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+#app-container {
+    width: 90%;
+    max-width: 500px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+    border: 5px solid #ffd700; /* Gold */
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #ff6347; /* Tomato */
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2em;
+    color: #4682b4; /* SteelBlue */
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 80%;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    font-family: 'Nanum Pen Script', cursive;
+}
+
+button {
+    background-color: #4682b4; /* SteelBlue */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin: 5px;
+    font-family: 'Nanum Pen Script', cursive;
+}
+
+button:hover {
+    background-color: #5a9bd5;
+    transform: scale(1.05);
+}
+
+.menu-button {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+}
+
+#quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+#lives {
+    color: #ff4757;
+}
+
+#score {
+    color: #2ed573;
+}
+
+#question {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+#answer-options button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: #ff7f50; /* Coral */
+}
+
+#answer-options button:hover {
+    background-color: #ff6347; /* Tomato */
+}
+
+#feedback {
+    margin-top: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#scoreboard-list {
+    list-style-type: none;
+    padding: 0;
+    font-size: 1.5em;
+}
+
+#scoreboard-list li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+#scoreboard-list li:nth-child(1) { font-weight: bold; color: #ffd700; }
+#scoreboard-list li:nth-child(2) { font-weight: bold; color: #c0c0c0; }
+#scoreboard-list li:nth-child(3) { font-weight: bold; color: #cd7f32; }

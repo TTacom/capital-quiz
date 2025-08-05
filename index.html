@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나라별 수도 맞추기 퀴즈</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- 시작 화면 -->
+        <div id="start-screen" class="screen active">
+            <h1>✨나라별 수도 맞추기 퀴즈✨</h1>
+            <p>안녕! 이름이 뭐니?</p>
+            <input type="text" id="name-input" placeholder="여기에 이름을 적어줘">
+            <button id="start-button">퀴즈 시작!</button>
+        </div>
+
+        <!-- 메인 메뉴 -->
+        <div id="menu-screen" class="screen">
+            <h2 id="welcome-message"></h2>
+            <p>무엇을 하고 싶니?</p>
+            <button class="menu-button" data-action="start-game">1. 게임 시작 (단계별)</button>
+            <button class="menu-button" data-action="select-continent">2. 게임 시작 (대륙 선택)</button>
+            <button class="menu-button" data-action="show-scoreboard">3. 점수판 보기</button>
+        </div>
+
+        <!-- 대륙 선택 화면 -->
+        <div id="continent-select-screen" class="screen">
+            <h2>퀴즈를 풀고 싶은 대륙을 선택해줘!</h2>
+            <div id="continent-buttons">
+                <button class="continent-button" data-continent="아시아">아시아</button>
+                <button class="continent-button" data-continent="유럽">유럽</button>
+                <button class="continent-button" data-continent="아메리카">아메리카</button>
+                <button class="continent-button" data-continent="아프리카">아프리카</button>
+                <button class="continent-button" data-continent="오세아니아">오세아니아</button>
+            </div>
+            <button id="back-to-menu-from-continent-select-btn" class="back-button">메인 메뉴로 돌아가기</button>
+        </div>
+
+        <!-- 퀴즈 설정 화면 -->
+        <div id="setup-screen" class="screen">
+            <h2>어떤 퀴즈로 할까?</h2>
+            <button id="multiple-choice-btn">객관식</button>
+            <button id="short-answer-btn">주관식</button>
+            <div id="choices-options" style="display: none; margin-top: 15px;">
+                <p>보기는 몇 개로 해줄까?</p>
+                <button class="choice-option-btn" data-count="2">2개</button>
+                <button class="choice-option-btn" data-count="3">3개</button>
+                <button class="choice-option-btn" data-count="4">4개</button>
+            </div>
+            <button id="back-to-menu-from-setup-btn" class="back-button">메인 메뉴로 돌아가기</button>
+        </div>
+
+        <!-- 퀴즈 화면 -->
+        <div id="quiz-screen" class="screen">
+            <div id="quiz-header">
+                <div id="lives"></div>
+                <div id="score">점수: 0</div>
+            </div>
+            <h2 id="level-title"></h2>
+            <p id="question"></p>
+            <div id="answer-options"></div>
+            <div id="short-answer-container" style="display: none;">
+                <input type="text" id="short-answer-input" placeholder="수도를 입력하세요">
+                <button id="submit-answer-btn">제출</button>
+            </div>
+            <div id="feedback"></div>
+        </div>
+
+        <!-- 게임 종료 화면 -->
+        <div id="game-over-screen" class="screen">
+            <h2>게임 종료!</h2>
+            <p id="final-score"></p>
+            <button id="restart-btn">처음으로 돌아가기</button>
+        </div>
+
+        <!-- 점수판 화면 -->
+        <div id="scoreboard-screen" class="screen">
+            <h2>🏆 명예의 전당 🏆</h2>
+            <ol id="scoreboard-list"></ol>
+            <button id="back-to-menu-from-scoreboard-btn">메인 메뉴로 돌아가기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
